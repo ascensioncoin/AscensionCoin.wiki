@@ -1,0 +1,192 @@
+[center][table][tr][td][/td][td][url=https://github.com/ascensioncoin/AscensionCoin][img width=70]https://image.ibb.co/cu0W20/ASNGit.png[/img][/url][/td][td][url=https://github.com/ascensioncoin/AscensionCoin/releases/download/v3.0.0/ascension-qt-win-v1.4.2.m.zip][img width=66]https://image.ibb.co/ctbFUf/ASNWin.png[/img][/url][/td][td][url=https://github.com/ascensioncoin/AscensionCoin/releases/download/v3.0.0/ascension-qt-mac-v1.4.2.m.dmg.zip][img width=46]https://image.ibb.co/cJOXaL/ASNMac.png[/img][/url][/td][td][url=https://github.com/ascensioncoin/AscensionCoin/releases/download/v3.0.0/ascensionLinuxV300.tar.gz][img width=50]https://image.ibb.co/bRO9N0/ASNLinux.png[/img][/url][/td][td][url=http://Later!][img width=42]https://image.ibb.co/mPVZpf/ASNAndroid.png[/img][/url][/td][td][url=https://twitter.com/AscensionASN][img width=70]https://image.ibb.co/b9uc9f/ASNTwitter.png[/img][/url][/td][td][url=https://kiwiirc.com/client/channel/#AscensionCoin][img width=46]https://image.ibb.co/fJjAUf/ASNhash.png[/img][/url][/td][/tr][/table][/center]
+
+[center][img width=800]https://image.ibb.co/mgkCaL/Ascencion.png[/img][/center][center][img width=250]https://i.imgur.com/Wx4m07B.png[/img][/center]
+
+Windows wallet: [url=https://github.com/ascensioncoin/AscensionCoin/releases/download/v3.0.0/ascension-qt-win-v1.4.2.m.zip]https://github.com/ascensioncoin/AscensionCoin/releases/download/v3.0.0/ascension-qt-win-v1.4.2.m.zip[/url]
+MacOS wallet: [url=https://github.com/ascensioncoin/AscensionCoin/releases/download/v3.0.0/ascension-qt-mac-v1.4.2.m.dmg.zip]https://github.com/ascensioncoin/AscensionCoin/releases/download/v3.0.0/ascension-qt-mac-v1.4.2.m.dmg.zip[/url]
+Linux wallet: [url=https://github.com/ascensioncoin/AscensionCoin/releases/download/v3.0.0/ascensionLinuxV300.tar.gz]https://github.com/ascensioncoin/AscensionCoin/releases/download/v3.0.0/ascensionLinuxV300.tar.gz[/url]
+
+Website [work in progress]: [url=http://ascensioncoin.org]http://ascensioncoin.org[/url]
+GitHub: [url=https://github.com/ascensioncoin/AscensionCoin]https://github.com/ascensioncoin/AscensionCoin[/url]
+Twitter: [url=https://twitter.com/AscensionASN]https://twitter.com/AscensionASN[/url]
+Slack: [url=https://ascensioncoin.slack.com]https://ascensioncoin.slack.com[/url]
+Official logo: [url=https://i.imgur.com/2fMxSVT.png]https://i.imgur.com/2fMxSVT.png[/url]
+Block explorer 1: [url=http://explorer.ascensioncoin.org]http://explorer.ascensioncoin.org[/url]
+Block explorer 2: [url=http://cryptobe.com/chain/Ascension]http://cryptobe.com/chain/Ascension[/url]
+Coinmarketcap [needs updating]: [url=https://coinmarketcap.com/currencies/ascension/]https://coinmarketcap.com/currencies/ascension/[/url]
+Coingecko: [url=https://www.coingecko.com/en/coins/ascension]https://www.coingecko.com/en/coins/ascension[/url]
+Donation address: [url=http://explorer.ascensioncoin.org/address/AW1tWkV2zZb2BeGkyvxV9jGMKahmqKceeX]AW1tWkV2zZb2BeGkyvxV9jGMKahmqKceeX[/url]
+Email: [url=http://ascensioncoin@gmail.com]ascensioncoin@gmail.com[/url]
+Code review by [url=https://bitcointalk.org/index.php?action=profile;u=317881]earlz[/url]: [url=https://bitcointalk.org/index.php?topic=984878.msg10745100#msg10745100]https://bitcointalk.org/index.php?topic=984878.msg10745100#msg10745100[/url]
+[s]Exchange Yobit (coming soon): [url=https://yobit.net/en/trade/ASN/BTC]https://yobit.net/en/trade/ASN/BTC[/url][/s]
+Exchange Micromm: [url=https://micromm.online/market/BTC-ASN]https://micromm.online/market/BTC-ASN[/url]
+
+
+
+
+[center][b][size=24pt][u]News[/u][/size][/b][/center]
+
+[size=14pt]
+2018 November 20 - [url=https://github.com/ascensioncoin/AscensionCoin/releases/download/v3.0.0/ascensionLinuxV300.tar.gz]Ubuntu QT wallet is now available[/url]
+2018 November 15 - [url=https://cryptobe.com/chain/Ascension]Second Ascension block explorer is up![/url]
+2018 November 12 - [url=https://twitter.com/AscensionASN]Twitter account added[/url]
+2018 November 09 - [url=http://explorer.ascensioncoin.org/]block explorer set up[/url]
+2018 November 07 - coin Version 3 relaunched with new dev team
+[/size]
+
+
+[center][b][size=24pt][u]TODO[/u][/size][/b][/center]
+[size=14pt]
+faucet
+move yobit to v3 blockchain
+add one more exchange
+MacOS and Windows wallets (can use version 1.4.2 from V1 thread for now)
+website (ascensioncoin.org)
+Update coinmarketcap, https://coinranking.com/coin/ascensioncoin-asn, etc
+[/size]
+
+[center][b][size=24pt][u]Roadmap[/u][/size][/b][/center]
+
+[center][table][tr]
+[td] [/td]
+[td][size=14pt]
+[b]Phase 1:[/b]
+Forum
+Web-site
+Sources on GitHub
+[/td][td]      [/td]
+[td][size=14pt]
+[b]Phase 2:[/b]
+Android wallet
+iOS wallet
+Web wallet
+[/td][td]      [/td]
+[td][size=14pt]
+[b]Phase 3:[/b]
+Standalone payment gateway
+Ascension marketplace
+Crowdfunding platform
+Cloud staking
+[/td][/tr][/table]
+[/center]
+
+
+[center][b][size=24pt][u]Our goals[/u][/size][/b][/center]
+
+[size=14pt]We had the opportunity to takeover Ascension. Like written above in the roadmap, we plan right now to make Ascension an usefull crypto to the people. We don't want to make a currency that has just the ability to be exchanged for BTC on an exchange, we want to return at the root of the money, with a crypto that as a REAL use. Isn't the the main utility of a currency to buy things with? That's why we'll work on massive adoption by merchants and stores. We want that this crypto is benefit to this community and for this we'll release a lot of services backed by Ascension such as a crowdfunding platform, an ebay-like site all backed by the anonymity and the safeness. After that Ascension is well-established, we'll work on masternodes, which will be implented just after the ebay-like site release. Together we'll ascend again![/size]
+
+
+[center][b][size=24pt][u]Details[/u][/size][/b][/center]
+
+[table][tr][td][/td]
+[td]
+
+[list][li][b]Name:[/b] Ascension (ASN)[/li][/list]
+[list][li][b]Algorithm:[/b] QuBit (in order: luffa, cubehash, shavite, simd, echo)[/li][/list]
+[list][li][b]Target block time:[/b] 120 second block time[/li][/list]
+[list][li][b]Proof:[/b] PoW + PoS Hybrid[/li][/list]
+[list][li][b]Duration:[/b] PoW Ends at Block 8500 (7 days mining)[/li][/list]
+[list][li][b]Note:[/b] block 1 contains 225,000 premine, blocks 2 to 100 are empty and used for the 2 checkpoints to secure the blockchain.[/li][/list]
+[list][li][b]PoW Block Reward:[/b] 101 - 8500 = Reward is equal to previous block number[/li][/list]
+[list][li][b]Total PoW period coins: [/b]~18,366,434.32052889[/li][/list]
+[list][li][b]PoS initiation:[/b] Block 50 (it runs concurrent with PoW)[/li][/list]
+[list][li][b]Mininum PoS stake age:[/b] 12 hours min coin stake age[/li][/list]
+[list][li][b]PoS block reward:[/b] 20% Annual Interest on Staked coins[/li][/list]
+[list][li][b]Pre-mine:[/b] 1.22 % of estimated total coin[/li][/list]
+[list][li][b]Max Clock Drift:[/b] 1 hours + or -[/li][/list]
+[list][li][b]TCP port Main:[/b] Main: 6225  RPC: 6224[/li][/list]
+[list][li][b]TCP port Testnet:[/b] Main: 16225  RPC:16224[/li]
+[/list]
+[/td]
+[td]      [/td]
+[td]
+
+        [b]SAMPLE CONF:[/b]
+        rpcuser=yourusername
+        rpcpassword=yourpassword
+        rpcallowip=yourip
+        rpcport=6224
+        daemon=1
+        server=1
+        listen=1
+        addnode=seed1.ascensioncoin.org
+        addnode=seed2.ascensioncoin.org
+        addnode=seed3.ascensioncoin.org
+
+[/td]
+[/tr][/table]
+
+[size=14pt]The first 86 blocks were mined prior to launch. Block 1 contained the pre-mine. Blocks 2 through 86 were empty blocks. A checkpoint was set to secure the network. The first block after this post will be block 87.[/size]
+
+[size=14pt]Seed-nodes are hard-coded into the wallet. Add-nodes in the conf file are not required.[/size]
+
+
+[center][b][size=24pt][u]Ascension wallet[/u][/size][/b][/center]
+
+[size=14pt][color=black]The new Ascension wallet [b]BETA[/b] is here! You can download it from the links at the top of this post. It contains a few new features that will be elaborated on below. In short, it now has a block explorer inside the wallet itself, has in-wallet encrypted messaging (which we call [b]AscendChat[/b]), and contains coin-join mixing technology (which we call [b]AscendSend[/b]). Without further ado, on to the details:[/color][/size]
+
+[center][b][size=14pt]AscendChat[/size][/b][/center]
+
+[size=14pt][b]AscendChat[/b] is encrypted in-wallet chat. You simply click on messages and then select the address you want to chat from, and the address you want to chat to. Enter your message and click send. Then click OK. Your message is now sent. You can now chat back and forth, securely, with anyone you wish.[/size]
+
+[center][img width=700]http://i.imgur.com/AkvZoJj.png[/img][/center]
+
+[center][b][size=14pt]AscendSend[/size][/b][/center]
+
+[size=14pt][b]AscendSend[/b] is essentially the coin-join feature with an ASN tweak or two. The nodes have been set up with 5001ASN on each for mixing purposes. This is required in order for it to mix coins properly. The current limit on [b]AscendSend[/b] is 5000ASN per transaction. This may be increased in the near future, but for now, don't send over 5000ASN in one transaction. This process requires a specific order of actions to achieve the desired result of sending through the coin-mixer.[/size]
+
+[center][img width=850]http://i.imgur.com/HtUMY89.png[/img][/center]
+
+How:
+ [b]1.[/b] Create a new wallet address and label it '[b]mixer[/b]'
+ [b]2.[/b] Send the amount of coins you want to send to your new '[b]mixer[/b]' address
+ [b]3.[/b] Wait for ~25 confirmations to pass.
+ [b]4.[/b] Enable coin control from the advanced features options in the wallet. Check how many coins are located in the wallet called [b]mixer[/b] and how many confirmations have passed for the mixer address balance.
+ [b]5.[/b] Go to the send coins page in the wallet.
+ [b]6.[/b] Enter the destination address.
+ [b]7.[/b] Enter the amount of coins you want to mix ([u][b]To a maximum limit of 5000[/b][/u])
+ [b]8.[/b] Select the '[b]sendanon[/b]' checkbox
+ [b]9.[/b] Press send and wait for a short amount of time for the notification to return. You will see a smaller amount in the notification due to the process splitting up the TX in to smaller amounts.
+ [b]10.[/b] The mixers will now process the smaller TX then send into the block chain to the destination address.
+
+
+[center][b][size=24pt][u]Exchanges[/u][/size][/b][/center]
+
+[size=14pt]Exchanges are coming soon!. If you run an exchange and are interested in adding ASN, please contact us here [url=https://bitcointalk.org/index.php?action=profile;u=2463423]via PM[/url] or email us at: [email]ascensioncoin@gmail.com[/email][/size]
+
+
+[center][b][size=24pt][u]Services[/u][/size][/b][/center]
+
+[size=14pt]Many thanks to the service providers who've added ASN. These include:
+http://coinmarketcap.com/currencies/ascension/?markets=all
+http://cryptobe.com/chain/Ascension
+https://www.cryptonator.com/rates/ASN-BTC
+http://www.countmycrypto.com/
+https://coinranking.com/coin/ascensioncoin-asn
+[url=http://explorer.ascensioncoin.org/]Block explorer[/url]
+[url=https://forum.bits.media/index.php?/topic/12234-asn-ascension-pos/]Russian translation[/url]
+
+If you run a service and are interested in adding ASN, please contact us here [url=https://bitcointalk.org/index.php?action=profile;u=2463423]via PM[/url] or email us at: [email]ascensioncoin@gmail.com[/email]
+
+Donation address: [url=http://explorer.ascensioncoin.org/address/AW1tWkV2zZb2BeGkyvxV9jGMKahmqKceeX]AW1tWkV2zZb2BeGkyvxV9jGMKahmqKceeX[/url]
+[/size]
+
+[center][b][size=24pt][u]Bounties[/u][/size][/b][/center]
+
+[size=14pt]Current pre-mine coins aren't for our personal use. They're for the benefit of the coin, to be used for bounties to acquire needed features and services for Ascension. We've begun utilizing the pre-mine for exactly that. The available bounties are as follows:
+
+[b]Promotion running now[/b]
+Free ASN: first 10 people who post their ASN wallet addresses in this thread will get 100 ASN for free.
+1 paid, 9 more to go
+
+Promotional art/graphics - 4000ASN
+Paper wallet generator - 5000ASN
+Gambling/dice - 5000ASN
+Web wallet - 20000ASN
+Twitter tipbot - 30000ASN
+Mobile wallet - 50000ASN (Android, IOS, Windows) 
+
+Please [b]DON'T[/b] do the work for any of these bounties until you PM us and get our approval. We don't want you to do all that hard work if someone has already staked a claim to it. The finished product must function properly to be paid the bounty. (this includes translations [b]NOT[/b] being google translate) If you believe you can add something worthy of a bounty that isn't listed here, please PM us or post it on the thread.
+[/size]
+
+[center][img]https://i.imgur.com/2fMxSVT.png[/img][/center]
