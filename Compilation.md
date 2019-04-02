@@ -74,13 +74,13 @@ make libleveldb.a libmemenv.a
 cd ../..
 qmake USE_UPNP=- USE_DBUS=1 USE_QRCODE=0 STATIC=1 RELEASE=1 BDB_INCLUDE_PATH=/usr/local/BerkeleyDB.4.8/include BDB_LIB_PATH=/usr/local/BerkeleyDB.4.8/lib
 ```
-Optional: modify Makefile to make official build:
+Modify Makefile to make official build:
 
-Add `-Wl,-Bstatic` and `-L/usr/local/BerkeleyDB.4.8/lib` to `LIBS` in proper places
-Example: `LIBS = $(SUBLIBS) -Wl,-Bstatic -L/usr/local/BerkeleyDB.4.8/lib -L/usr/X11R6/lib64 -lminiupnpc /home/user/AscensionCoin/src/leveldb/libleveldb.a /home/user/AscensionCoin/src/leveldb/libmemenv.a -lrt -ldb_cxx -lboost_system -lboost_filesystem-lboost_program_options -lboost_thread -lboost_date_time -lboost_chrono -Wl,-Bdynamic -lQt5Widgets -L/usr/lib/x86_64-linux-gnu -lQt5DBus -lQt5Gui -lQt5Core -lpthread -lGL -lqrencode -lssl -lcrypto`
+```
+LIBS = $(SUBLIBS) -Wl,-Bstatic -L/usr/local/BerkeleyDB.4.8/lib -L/usr/X11R6/lib64 -lminiupnpc /home/ubuntu/AscensionCoin/src/leveldb/libleveldb.a /home/ubuntu/AscensionCoin/src/leveldb/libmemenv.a -lrt -ldb_cxx -lboost_system -lboost_filesystem -lboost_program_options -lboost_thread -lboost_date_time -lboost_chrono -Wl,-Bdynamic -lQt5Widgets -L/usr/lib/x86_64-linux-gnu -lQt5DBus -lQt5Gui -lQt5Core -lpthread -lGL -lqrencode -lssl -lcrypto -Wl,--copy-dt-needed-entries -lz -levent
+```
 
-Add to `INCPATH` the path `-I/usr/local/BerkeleyDB.4.8/include`
-
+then execute
 ```
 make
 ```
