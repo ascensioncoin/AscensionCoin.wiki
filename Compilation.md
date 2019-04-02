@@ -111,14 +111,13 @@ server=1
 staking=1
 ```
 
-
-***Windows***
+# ***Windows***
 
 steps: https://github.com/ascensioncoin/AscensionCoin/blob/master/doc/build-msw.txt
 
 
 
-***MacOS X***
+# ***MacOS X***
 
 steps: https://github.com/ascensioncoin/AscensionCoin/blob/master/doc/readme-qt.rst
 
@@ -134,4 +133,10 @@ USE_UPNP=-
 cd leveldb
 make
 make libmemenv.a
+```
+
+
+# Packaging
+```
+tar -czvf AscensionUbuntu310.tar.gz ascension-qt
 ```
