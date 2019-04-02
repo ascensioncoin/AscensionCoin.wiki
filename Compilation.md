@@ -113,11 +113,13 @@ staking=1
 
 
 ***Windows***
+
 steps: https://github.com/ascensioncoin/AscensionCoin/blob/master/doc/build-msw.txt
 
 
 
 ***MacOS X***
+
 steps: https://github.com/ascensioncoin/AscensionCoin/blob/master/doc/readme-qt.rst
 
 
