@@ -135,6 +135,9 @@ make
 make libmemenv.a
 ```
 
+Run qmake: /Users/user/Qt/5.10.1/clang_64/bin/qmake RELEASE=1
+then make
+
 
 # Packaging
 ```
