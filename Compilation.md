@@ -135,8 +135,15 @@ make
 make libmemenv.a
 ```
 
-Run qmake: /Users/user/Qt/5.10.1/clang_64/bin/qmake RELEASE=1
-then make
+Run qmake: `/Users/user/Qt/5.10.1/clang_64/bin/qmake RELEASE=1`
+
+then
+
+`make`
+
+then execute ./macdeploy.sh
+
+More info: https://doc.qt.io/qt-5.11/osx-deployment.html
 
 
 # Packaging
